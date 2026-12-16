@@ -28,7 +28,7 @@ selectors = "0.39.0"
 cssparser = "0.37.0"  # selectors 0.39 is built against cssparser 0.37; 0.38 splits the ToCss trait
 precomputed-hash = "0.1.1"
 taffy = { version = "0.5", features = ["std"] }
-cosmic-text = "0.12"
+cosmic-text = "0.19"
 fontdb = "0.22"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif"] }
 resvg = "0.50"
